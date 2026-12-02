@@ -21,7 +21,7 @@ I design and build **internal school systems** that replace paper forms, Excel w
 ## Technology
 
 <p>
-  <img src="https://skillicons.dev/icons?i=azure,nextjs,react,ts,nodejs,githubactions,github,vscode&perline=8" alt="Azure, Next.js, React, TypeScript, Node.js, GitHub Actions, GitHub, VS Code">
+  <img src="https://skillicons.dev/icons?i=azure,nextjs,react,ts,vite,tailwind,nodejs,dotnet,githubactions,github,vscode&perline=11" alt="Azure, Next.js, React, TypeScript, Vite, Tailwind CSS, Node.js, .NET, GitHub Actions, GitHub, VS Code">
 </p>
 
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?logo=microsoft&logoColor=white)
@@ -36,13 +36,13 @@ I design and build **internal school systems** that replace paper forms, Excel w
 
 ## How my apps are built
 
-Every app follows the same security-first pattern. Only signed-in members of the school tenant can get in, and tokens never reach the browser.
+Every app follows the same security-first pattern. Only signed-in members of the school tenant can get in, permissions are enforced on the server, and tokens never reach the browser.
 
 ```mermaid
 flowchart LR
     U["👩‍🏫 Staff / 🎓 Students"] -->|Sign in| E["Microsoft Entra ID<br/>school tenant only"]
-    E --> W["Next.js app<br/>server-first rendering"]
-    W --> B["Backend-for-Frontend<br/>tokens stay on the server"]
+    E --> W["Web app<br/>Next.js or React + Vite"]
+    W --> B["Server API<br/>BFF / Azure Functions<br/>tokens stay on the server"]
     B --> C{"Access checks<br/>1. Microsoft sign-in<br/>2. School domain<br/>3. Allow-list<br/>4. Active account"}
     C -->|Pass| D[("Azure Cosmos DB")]
     G["GitHub Actions CI/CD"] -.deploys.-> W
@@ -53,6 +53,22 @@ flowchart LR
 | 🔐 **Security** | Tenant-restricted sign-in, signed HttpOnly session cookies, layered server-side checks |
 | ⚙️ **Delivery** | GitHub → GitHub Actions → Azure Static Web Apps |
 | 💴 **Cost** | Built to run on Azure free tiers |
+| 🧱 **Reusable foundation** | My own **Azure School App Starter**: separate student and staff portals and APIs, deny-by-default authorization, Bicep infrastructure, and unit, integration and Playwright tests |
+
+---
+
+## ⭐ Featured: BM EdgeAI
+
+**An AI-powered study partner for IB Diploma Programme Business Management.**
+
+Students get feedback on their answers within seconds, written in the IB's own terms (command terms, markbands and mark schemes). The app tracks where each student loses marks by unit, skill and command term, then has AI write new practice questions aimed at those weak points. Teachers stay in control of every mark.
+
+![React](https://img.shields.io/badge/React-18-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
+![Azure Functions](https://img.shields.io/badge/Azure%20Functions-v4-0062AD?logo=azurefunctions&logoColor=white)
+![Cosmos DB](https://img.shields.io/badge/Azure%20Cosmos%20DB-0078D4?logo=microsoftazure&logoColor=white)
+![Entra ID](https://img.shields.io/badge/Sign--in-Microsoft%20Entra%20ID-0078D4?logo=microsoft&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-1%2C556%20passing-2ea44f)
 
 ---
 
@@ -63,6 +79,7 @@ flowchart LR
 ### 🗂️ School operations
 | System | What it does |
 |---|---|
+| **English Dept Calendar** | Scheduling hub for the English department: timetables, lessons, unit plans and calendar sync |
 | **ICT Asset Management** | Tracks school devices and equipment, with role-based access |
 | **Student Activity Approval** | Replaces the paper 公欠願 (activity absence) approval process with an online workflow |
 | **Student Hub** | One sign-in page where students find the school apps they're allowed to use |
@@ -77,14 +94,26 @@ flowchart LR
 ### 🧭 Student support & records
 | System | What it does |
 |---|---|
-| **Career Guidance** | Career planning app for students, with email notifications |
+| **Career Guidance** | Tracks university applications across students, teachers and admins (now being migrated to .NET) |
 | **Transcript Converter** | Turns Japanese 調査書 records into English IBDP transcript PDFs |
+
+---
+
+## Beyond school
+
+Projects I build outside my school role, for clients and as products.
+
+| Project | What it is |
+|---|---|
+| **Business CRM** *(client project)* | Desktop CRM for Windows and Mac, built as one Avalonia (.NET) app, with updates pushed to installed copies |
+| **Shipping Line Monitor** *(demo)* | Vessel monitoring and logging dashboard for a shipping operations team |
+| **BusFlow** *(in planning)* | Japanese-first, map-first bus information platform for web, Android and iOS |
 
 ---
 
 ## Current focus
 
-- 📅 Moving timetabling and curriculum management off spreadsheets
+- 📅 Building an AI timetabling app to replace weeks of manual timetable checking, and moving curriculum management off spreadsheets
 - 🤖 Using AI-assisted development to deliver faster without cutting corners on security
 - 🏫 Leading digital transformation and digital citizenship (情報モラル) at MOIS
 
