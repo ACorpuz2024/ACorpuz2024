@@ -90,18 +90,9 @@ Projects I build outside my school role, for clients and as products.
 
 ## Current focus
 
-### 🚧 In development
-| Project | Goal |
-|---|---|
-| **AI Timetabling** | Teacher timetables currently take about a month of manual checking. AI drafts the timetable from each teacher's subjects and conditions, and staff review the result. The aim is to cut that workload by around 90%. |
-| **Curriculum Management** | Replaces the English department's Excel curriculum workbook with a shared web app |
-| **LAP Workspace** | Brings the LAP course's Forms, Class Notebook, OneDrive and Teams work into one place for students, advisors and admins |
-| **Career Guidance on .NET** | Moving the university application tracker to .NET and adding push notifications |
-
-### 🏫 At school
-- Leading MOIS's digital transformation as a Microsoft Showcase School
-- Teaching digital citizenship (情報モラル) and producing the school's AI guidelines for students
-- Running Microsoft 365, Teams and Azure securely for the whole school
+- 🏫 **Leading digital transformation (DX)** at MOIS
+- ☁️ **Building full-stack Azure web apps** for school operations, teaching and student support
+- 🤖 **AI-assisted development** to deliver secure, production-ready apps faster
 
 ---
 
