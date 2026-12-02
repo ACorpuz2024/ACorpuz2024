@@ -34,29 +34,6 @@ I design and build **internal school systems** that replace paper forms, Excel w
 
 ---
 
-## How my apps are built
-
-Every app follows the same security-first pattern. Only signed-in members of the school tenant can get in, permissions are enforced on the server, and tokens never reach the browser.
-
-```mermaid
-flowchart LR
-    U["👩‍🏫 Staff / 🎓 Students"] -->|Sign in| E["Microsoft Entra ID<br/>school tenant only"]
-    E --> W["Web app<br/>Next.js or React + Vite"]
-    W --> B["Server API<br/>BFF / Azure Functions<br/>tokens stay on the server"]
-    B --> C{"Access checks<br/>1. Microsoft sign-in<br/>2. School domain<br/>3. Allow-list<br/>4. Active account"}
-    C -->|Pass| D[("Azure Cosmos DB")]
-    G["GitHub Actions CI/CD"] -.deploys.-> W
-```
-
-| | |
-|---|---|
-| 🔐 **Security** | Tenant-restricted sign-in, signed HttpOnly session cookies, layered server-side checks |
-| ⚙️ **Delivery** | GitHub → GitHub Actions → Azure Static Web Apps |
-| 💴 **Cost** | Built to run on Azure free tiers |
-| 🧱 **Reusable foundation** | My own **Azure School App Starter**: separate student and staff portals and APIs, deny-by-default authorization, Bicep infrastructure, and unit, integration and Playwright tests |
-
----
-
 ## ⭐ Featured: BM EdgeAI
 
 **An AI-powered study partner for IB Diploma Programme Business Management.**
