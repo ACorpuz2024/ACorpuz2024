@@ -3,13 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.credly.com/badges/4e913c9c-3ecf-49e5-a925-9c31e4fd6bb4"><img src="https://images.credly.com/images/e80f2ee5-6b9a-4071-885b-43a69ef6f7b7/linkedin_thumb_blob" alt="Microsoft Elevate Educator Fellow 2026-2028" width="120"></a>
+  <a href="https://www.credly.com/badges/4e913c9c-3ecf-49e5-a925-9c31e4fd6bb4"><img src="https://images.credly.com/size/340x340/images/e80f2ee5-6b9a-4071-885b-43a69ef6f7b7/blob" alt="Microsoft Elevate Educator Fellow 2026-2028" width="170"></a>
   &nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/e95b995e-310f-43a5-86a2-35a7f10f97c1"><img src="https://images.credly.com/images/810b5fba-b9a0-4f81-b77f-604cd5b49d60/linkedin_thumb_blob" alt="Microsoft Elevate Beacon School System 2026-2028" width="120"></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/IB%20DP%20Business%20Management-1E3A5F?style=for-the-badge" alt="IB DP Business Management">
+  <a href="https://www.credly.com/badges/e95b995e-310f-43a5-86a2-35a7f10f97c1"><img src="https://images.credly.com/size/340x340/images/810b5fba-b9a0-4f81-b77f-604cd5b49d60/blob" alt="Microsoft Elevate Beacon School System 2026-2028" width="170"></a>
 </p>
 
 ## About
