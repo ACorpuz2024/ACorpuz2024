@@ -3,8 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="./badges/mie-fellow.svg" alt="Microsoft Elevate Educator Fellow" height="72">
-  <img src="./badges/beacon-school.svg" alt="Microsoft Elevate Beacon School" height="72">
+  <a href="https://www.credly.com/badges/4e913c9c-3ecf-49e5-a925-9c31e4fd6bb4"><img src="https://images.credly.com/images/e80f2ee5-6b9a-4071-885b-43a69ef6f7b7/linkedin_thumb_blob" alt="Microsoft Elevate Educator Fellow 2026-2028" width="120"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/e95b995e-310f-43a5-86a2-35a7f10f97c1"><img src="https://images.credly.com/images/810b5fba-b9a0-4f81-b77f-604cd5b49d60/linkedin_thumb_blob" alt="Microsoft Elevate Beacon School System 2026-2028" width="120"></a>
 </p>
 
 <p align="center">
