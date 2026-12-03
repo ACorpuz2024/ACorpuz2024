@@ -3,8 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Microsoft%20Showcase%20School-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Showcase School">
-  <img src="https://img.shields.io/badge/MIEE-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Innovative Educator Expert">
+  <img src="./badges/mie-fellow.svg" alt="Microsoft Innovative Educator Fellow" height="72">
+  <img src="./badges/beacon-school.svg" alt="Microsoft Beacon School" height="72">
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/IB%20DP%20Business%20Management-1E3A5F?style=for-the-badge" alt="IB DP Business Management">
 </p>
 
