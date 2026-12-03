@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="./badges/mie-fellow.svg" alt="Microsoft Innovative Educator Fellow" height="72">
-  <img src="./badges/beacon-school.svg" alt="Microsoft Beacon School" height="72">
+  <img src="./badges/mie-fellow.svg" alt="Microsoft Elevate Educator Fellow" height="72">
+  <img src="./badges/beacon-school.svg" alt="Microsoft Elevate Beacon School" height="72">
 </p>
 
 <p align="center">
